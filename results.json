@@ -1,0 +1,33 @@
+{
+  "chain": "QMS Testnet 2",
+  "chainId": 19480,
+  "rpc": "https://rpc.testnet.qms.finance",
+  "explorer": "https://testnet.qmsscan.io",
+  "faucet": "https://faucet.testnet.qms.finance",
+  "quest": "0x49a2E10221b2e3D25225cDbf489Ab728854a36a2",
+  "faucetTx": "0x7235dbf4e89bcff9c04f824352bbb085a1e3bf0fd2b90ba4bf19fb604c133301",
+  "faucetTxUrl": "https://testnet.qmsscan.io/tx/0x7235dbf4e89bcff9c04f824352bbb085a1e3bf0fd2b90ba4bf19fb604c133301",
+  "deco": {
+    "address": "0xCfb5914011c05dB909D4ceE00a27302c46184cDf",
+    "addressUrl": "https://testnet.qmsscan.io/address/0xCfb5914011c05dB909D4ceE00a27302c46184cDf",
+    "tx": "0x194542f8b5a7dfe53f84e04121709a81371d0d5519974c0534440a846310cf71",
+    "txUrl": "https://testnet.qmsscan.io/tx/0x194542f8b5a7dfe53f84e04121709a81371d0d5519974c0534440a846310cf71",
+    "block": 253160,
+    "gasUsed": "648495",
+    "gasPriceWei": "100000007",
+    "feeQMS": "0.000064849504539465",
+    "name": "Deco Token",
+    "symbol": "DECO",
+    "decimals": 18,
+    "totalSupply": "1000000.0",
+    "questBalanceDECO": "1000000.0",
+    "owner": "0x49a2E10221b2e3D25225cDbf489Ab728854a36a2",
+    "codeBytes": 2124
+  },
+  "questQMSBefore": "2.98",
+  "questQMSAfter": "2.979935150495460535",
+  "nonceBefore": 0,
+  "evmVersion": "paris",
+  "solc": "0.8.38+commit.1835d247.Emscripten.clang",
+  "deployedAtGMT7": "2026-12-30T04:16:15.820+07:00"
+}
